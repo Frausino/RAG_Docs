@@ -8,8 +8,10 @@ load_dotenv()
 
 CAMINHO_DATA_BASE = "data_base"
 
+#prompt de template
+
 prompt_template = """
-Resposnda a pergunta do usuário:
+Responda a pergunta do usuário:
 {pergunta}
 
 com base nessas informações:
